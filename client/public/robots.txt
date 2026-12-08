@@ -1,0 +1,6 @@
+# robots.txt for https://dealhunt-clone.vercel.app/
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://dealhunt-clone.vercel.app/sitemap.xml

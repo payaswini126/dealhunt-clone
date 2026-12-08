@@ -80,7 +80,7 @@ Import the repo with **Root Directory `./`** and **Framework Preset “Other”*
 output settings, so no overrides and no env vars are needed.
 
 ## Live demo
-https://dealhunt-clone.vercel.app (to be imported on Vercel)
+**https://dealhunt-clone.vercel.app**
 
 ## Screenshots
 | Landing | Dashboard | Status board |
